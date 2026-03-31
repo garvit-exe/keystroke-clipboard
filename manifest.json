@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Clipboard Keystroker",
+  "version": "1.0",
+  "description": "Types out clipboard content line by line, mimicking keystrokes.",
+  "permissions": [
+    "clipboardRead",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "execute-paste": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+V",
+        "mac": "Command+Shift+V"
+      },
+      "description": "Type out clipboard content"
+    }
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
